@@ -87,9 +87,47 @@ Edit `config.py` to customize:
 - Multicast settings
 - Port numbers
 
-## License
+## Algorithm Details
 
-MIT License
+### Leader Election
+The system implements a distributed leader election algorithm that:
+- Selects a leader based on node priority
+- Handles leader failures automatically
+- Maintains election state across nodes
+
+### Heartbeat Protocol
+- Periodic health checks between nodes
+- Configurable timeout intervals
+- Automatic failure detection and recovery
+
+## Architecture
+
+The system is built on a peer-to-peer architecture with:
+- Decentralized node discovery
+- Distributed state management
+- Fault tolerance mechanisms
+- Multicast-based communication
+
+## Testing
+
+To test the system:
+```bash
+# Start multiple nodes
+python node.py --id 1
+python node.py --id 2
+python node.py --id 3
+```
+
+## Contributing
+
+Contributions are welcome! Feel free to submit issues and pull requests.
+
+## Troubleshooting
+
+- **Nodes not discovering**: Check network connectivity and firewall settings
+- **GUI not launching**: Ensure tkinter is installed (`python -m tkinter`)
+- **Multicast issues**: Verify multicast is enabled on your network
+
 
 ## Author
 
