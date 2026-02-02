@@ -128,7 +128,3 @@ Contributions are welcome! Feel free to submit issues and pull requests.
 - **GUI not launching**: Ensure tkinter is installed (`python -m tkinter`)
 - **Multicast issues**: Verify multicast is enabled on your network
 
-
-## Author
-
-Kanak Pandit
